@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Build artifacts
+dist/
+build/
+*.whl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Runtime data (dev / test artifacts)
+_dev/
+notebook.db
+notebook.db-wal
+notebook.db-shm
+artifacts/
+
+# OS
+.DS_Store
+Thumbs.db
