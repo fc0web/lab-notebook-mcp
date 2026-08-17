@@ -43,6 +43,12 @@ LAB_NOTEBOOK_MODE=rw LAB_NOTEBOOK_ROOT=./_dev python -m lab_notebook
 - **Rei-Automator STEP 1340 audit-log.ts** (2026-08-17): hash chain primitive origin、
   本 project は SQLite WAL + append-only + supersede で 別方式 の integrity 保証
 
+## Repository
+
+- GitHub: <https://github.com/fc0web/lab-notebook-mcp>
+- Related: <https://github.com/fc0web/benchtop-mcp> (measurement I/O 姉妹 project)
+- Rei stack site page: <https://rei-aios.pages.dev/tools/lab-notebook-mcp-phase1-arc-2026-08-17/>
+
 ## License
 
 MIT (v0.x)。 v1.0+ での license 切替の 可能性 あり (LICENSE file 参照時に 決定)。
